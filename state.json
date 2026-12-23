@@ -513,6 +513,23 @@
    "pnl": 153.54,
    "exit_price": 3596.34,
    "closed_at": "2026-12-22T12:30:00+00:00"
+  },
+  {
+   "id": 28,
+   "opened_at": "2026-12-23T15:15:00+00:00",
+   "side": "SELL",
+   "symbol": "GC=F",
+   "entry": 3590.8,
+   "stop_loss": 3604.05,
+   "take_profit": 3570.92,
+   "lot": 0.08,
+   "confidence": 86,
+   "risk_reward": 1.5,
+   "reason": "EMA20<EMA50 (downtrend), MACD bearish",
+   "source": "rules",
+   "mode": "cloud-paper",
+   "result": "OPEN",
+   "pnl": null
   }
  ],
  "equity": [
@@ -625,9 +642,9 @@
    "balance": 10770.6
   }
  ],
- "last_candle": "2026-12-23T07:45:00+00:00",
+ "last_candle": "2026-12-23T15:15:00+00:00",
  "halted_day": null,
  "halted_reason": "",
- "runs": 106,
+ "runs": 107,
  "started_at": "2026-11-16T14:47:50.911358+00:00"
 }
