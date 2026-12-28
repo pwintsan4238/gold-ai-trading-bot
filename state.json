@@ -1,5 +1,5 @@
 {
- "balance": 10960.79,
+ "balance": 11124.63,
  "trades": [
   {
    "id": 1,
@@ -585,8 +585,10 @@
    "reason": "EMA20<EMA50 (downtrend), MACD bearish",
    "source": "rules",
    "mode": "cloud-paper",
-   "result": "OPEN",
-   "pnl": null
+   "result": "WIN",
+   "pnl": 163.84,
+   "exit_price": 3597.42,
+   "closed_at": "2026-12-28T13:15:00+00:00"
   }
  ],
  "equity": [
@@ -709,11 +711,15 @@
   {
    "ts": "2026-12-24T15:00:00+00:00",
    "balance": 10960.79
+  },
+  {
+   "ts": "2026-12-28T13:15:00+00:00",
+   "balance": 11124.63
   }
  ],
- "last_candle": "2026-12-28T10:45:00+00:00",
+ "last_candle": "2026-12-28T21:00:00+00:00",
  "halted_day": null,
  "halted_reason": "",
- "runs": 128,
+ "runs": 129,
  "started_at": "2026-11-16T14:47:50.911358+00:00"
 }
