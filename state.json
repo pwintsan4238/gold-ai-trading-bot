@@ -1,5 +1,5 @@
 {
- "balance": 11124.63,
+ "balance": 11021.13,
  "trades": [
   {
    "id": 1,
@@ -604,6 +604,25 @@
    "reason": "EMA20>EMA50 (uptrend), MACD bullish, RSI 58 neutral-healthy",
    "source": "rules",
    "mode": "cloud-paper",
+   "result": "LOSS",
+   "pnl": -103.5,
+   "exit_price": 3613.15,
+   "closed_at": "2026-12-29T10:15:00+00:00"
+  },
+  {
+   "id": 33,
+   "opened_at": "2026-12-29T11:45:00+00:00",
+   "side": "SELL",
+   "symbol": "GC=F",
+   "entry": 3602.8,
+   "stop_loss": 3613.07,
+   "take_profit": 3587.4,
+   "lot": 0.1,
+   "confidence": 86,
+   "risk_reward": 1.5,
+   "reason": "EMA20<EMA50 (downtrend), MACD bearish",
+   "source": "rules",
+   "mode": "cloud-paper",
    "result": "OPEN",
    "pnl": null
   }
@@ -732,11 +751,15 @@
   {
    "ts": "2026-12-28T13:15:00+00:00",
    "balance": 11124.63
+  },
+  {
+   "ts": "2026-12-29T10:15:00+00:00",
+   "balance": 11021.13
   }
  ],
- "last_candle": "2026-12-29T03:30:00+00:00",
+ "last_candle": "2026-12-29T11:45:00+00:00",
  "halted_day": null,
  "halted_reason": "",
- "runs": 130,
+ "runs": 131,
  "started_at": "2026-11-16T14:47:50.911358+00:00"
 }
