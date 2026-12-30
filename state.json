@@ -763,9 +763,9 @@
    "balance": 11175.13
   }
  ],
- "last_candle": "2026-12-30T15:45:00+00:00",
+ "last_candle": "2026-12-30T21:30:00+00:00",
  "halted_day": null,
  "halted_reason": "",
- "runs": 135,
+ "runs": 136,
  "started_at": "2026-11-16T14:47:50.911358+00:00"
 }
